@@ -11,7 +11,7 @@ Whilst it doesn't have the MyTiMic's PTT debounce or bypassing, it retains the s
 
 **Size:** approx. 46.7 × 18.8 × 14.5 mm assembled.
 
-**MyTiMic - full version** https://m9oms.com/product/mytimic_v_1-microphone/
+**MyTiMic (full version)** https://m9oms.com/product/mytimic_v_1-microphone/
 
 **PCB only** https://m9oms.com/product/m9oms-mytimic-pcb-only/
 
