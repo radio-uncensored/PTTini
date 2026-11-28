@@ -13,6 +13,8 @@ Whilst it doesn't have the MyTiMic's PTT debounce or bypassing, it retains the s
 
 **MyTiMic - full version** https://m9oms.com/product/mytimic_v_1-microphone/
 
+**PCB only** https://m9oms.com/product/m9oms-mytimic-pcb-only/
+
 ---
 
 ## BOM & Gerber:
