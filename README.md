@@ -7,13 +7,11 @@
 
 The same mini mic, stripped back: **PCB based, with a PTT tactile switch and a threaded 3.5 mm jack in the BOM**. The housing and dimensions are different, for easier printing on an ordinary home FDM printer.
 
-The PCBs don't have PTT debounce or bypassing, but the stitched ground planes. All files are available below. **KX2, and 'DUAL' versions of the PCB have been added**. Future revisions will focus on the housing if changes need to be made.
+The PCBs don't have PTT debounce or bypassing, but retain the stitched ground planes. All files are available below. **KX2, and 'DUAL' versions of the PCB have been added**. Future revisions will focus on the housing if changes need to be made.
 
 **Size:** approx. 46.7 × 18.8 × 14.5 mm assembled.
 
 **MyTiMic (MJF kit)** https://m9oms.com/product/mytimic_v_1-microphone/
-
-**MyTiMic (PCB only)** https://m9oms.com/product/m9oms-mytimic-pcb-only/
 
 ---
 
