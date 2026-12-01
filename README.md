@@ -11,17 +11,18 @@ The PCBs don't have PTT debounce or bypassing, but retain the stitched ground pl
 
 **Size:** approx. 46.7 × 18.8 × 14.5 mm assembled.
 
-**MyTiMic (MJF kit)** https://m9oms.com/product/mytimic_v_1-microphone/
+**MyTiMic (MJF kit)** <https://m9oms.com/product/mytimic_v_1-microphone/>
 
 ---
 
 ## BOM & Gerber:
-**https://github.com/radio-uncensored/PTTini/tree/main/Bom_Gerber**
+**<https://github.com/radio-uncensored/PTTini/tree/main/Bom_Gerber>**
 
 Please read 'PCB_info.md' before downloading.
 
 ## STEP Files:
-**https://github.com/radio-uncensored/PTTini/tree/main/STEP**
+**<https://github.com/radio-uncensored/PTTini/tree/main/STEP>**
+
 | File | What it is | Updated |
 |---|---|---|
 | `M9OMS_PTTini_bottom**.step` | Bottom half, already in print orientation | 23/11/26 07:55z | 
