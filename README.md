@@ -13,7 +13,7 @@ The PCBs don't have PTT debounce or bypassing, but retain the stitched ground pl
 
 ---
 
-**MyTiMic (MJF kit, with PTT debounce and bypassing)** <https://m9oms.com/product/mytimic_v_1-microphone/>
+**[M9OMS MyTiMic](https://m9oms.com/product/mytimic_v_1-microphone/)** (MJF kit, with PTT debounce and bypassing)
 
 ---
 
