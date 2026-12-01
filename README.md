@@ -11,7 +11,9 @@ The PCBs don't have PTT debounce or bypassing, but retain the stitched ground pl
 
 **Size:** approx. 46.7 × 18.8 × 14.5 mm assembled.
 
-**MyTiMic (MJF kit)** <https://m9oms.com/product/mytimic_v_1-microphone/>
+---
+
+**MyTiMic (MJF kit, with PTT debounce and bypassing)** <https://m9oms.com/product/mytimic_v_1-microphone/>
 
 ---
 
